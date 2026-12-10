@@ -1,0 +1,6 @@
+[
+  {"line": "F", "direction": "E", "agency": "SF", "stop_code": "15643", "name": "Market & 4th, to Fisherman's Wharf"},
+  {"line": "F", "direction": "W", "agency": "SF", "stop_code": "15678", "name": "Market & Kearny, to Castro"},
+  {"line": "7", "direction": "E", "agency": "SF", "stop_code": "15641", "name": "Market & 3rd, to Transit Center"},
+  {"line": "7", "direction": "W", "agency": "SF", "stop_code": "15678", "name": "Market & Kearny, to Ocean Beach"}
+]

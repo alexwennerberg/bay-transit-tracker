@@ -1,0 +1,14 @@
+transit tracker
+
+for raspberry pi zero w with inkyphat hat
+
+add key to 'apikey' file. acquire here: https://511.org/open-data/transit
+
+api docs:
+https://511.org/media/6657/show
+
+config: copy example.json to stops.json and list the stops you want
+(or pass --stops path/to/file.json). stop codes come from 511's
+/transit/stops and /transit/patterns endpoints
+
+cable car icon: "BSicon CCAR" by Useddenim, Wikimedia Commons, CC0. see assets/LICENSE.md

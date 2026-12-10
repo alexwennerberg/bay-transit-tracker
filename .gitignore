@@ -1,0 +1,6 @@
+apikey
+deploy/
+
+preview.png
+__pycache__/
+stops.json
